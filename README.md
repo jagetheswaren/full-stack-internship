@@ -1,4 +1,6 @@
-# Daily Learning & Development Log
+# Full-Stack Student Management System
+
+## Daily Learning & Development Log
 
 **Duration:** November 24 – December 4, 2026  
 **Focus:** Full-Stack Web Development  
@@ -259,4 +261,4 @@ test/                    API behavior tests
 
 ## GitHub
 
-Source repository: [jagetheswaren/student-management-system](https://github.com/jagetheswaren/student-management-system). The code is published on GitHub; GitHub source hosting does not run the application as a live website. Follow the deployment steps above to host the app. Keep `.env`, passwords, signing keys, and database credentials private.
+Source repository: [jagetheswaren/full-stack-student-management-system](https://github.com/jagetheswaren/full-stack-student-management-system). The code is published on GitHub; GitHub source hosting does not run the application as a live website. Follow the deployment steps above to host the app. Keep `.env`, passwords, signing keys, and database credentials private.
