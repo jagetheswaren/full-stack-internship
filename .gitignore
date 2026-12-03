@@ -1,9 +1,10 @@
 node_modules/
 dist/
-client/node_modules/
-client/dist/
-server/uploads/
+uploads/
+**/uploads/
 .env
 .env.*
 !.env.example
+*.log
 npm-debug.log*
+.DS_Store
