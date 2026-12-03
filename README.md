@@ -1,4 +1,4 @@
-# Full-Stack Student Management System
+# Full-Stack :internship
 
 ## Daily Learning & Development Log
 
@@ -261,4 +261,4 @@ test/                    API behavior tests
 
 ## GitHub
 
-Source repository: [jagetheswaren/full-stack-student-management-system](https://github.com/jagetheswaren/full-stack-student-management-system). The code is published on GitHub; GitHub source hosting does not run the application as a live website. Follow the deployment steps above to host the app. Keep `.env`, passwords, signing keys, and database credentials private.
+Source repository: [jagetheswaren/full-stack-internship](https://github.com/jagetheswaren/full-stack-internship). The code is published on GitHub; GitHub source hosting does not run the application as a live website. Follow the deployment steps above to host the app. Keep `.env`, passwords, signing keys, and database credentials private.
