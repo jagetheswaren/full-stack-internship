@@ -1,4 +1,4 @@
-import { createContext, useContext, useEffect, useMemo, useState } from "react";
+import { createContext, useContext, useEffect, useMemo, useRef, useState } from "react";
 
 const ChatContext = createContext(null);
 const STORAGE_KEY = "orbit-chat-sessions";
@@ -16,6 +16,7 @@ function readSessions() {
 export function ChatProvider({ children }) {
   const [sessions, setSessions] = useState(readSessions);
   const [activeSessionId, setActiveSessionId] = useState(null);
+  const activeSessionIdRef = useRef(null);
   const [theme, setTheme] = useState(() => localStorage.getItem(THEME_KEY) || "dark");
   const [sidebarOpen, setSidebarOpen] = useState(false);
 
@@ -38,16 +39,19 @@ export function ChatProvider({ children }) {
     setSidebarOpen,
     toggleTheme: () => setTheme((current) => current === "dark" ? "light" : "dark"),
     newChat: () => {
+      activeSessionIdRef.current = null;
       setActiveSessionId(null);
       setSidebarOpen(false);
     },
     openSession: (id) => {
+      activeSessionIdRef.current = id;
       setActiveSessionId(id);
       setSidebarOpen(false);
     },
     saveMessages: (messages) => {
-      if (activeSessionId) {
-        setSessions((current) => current.map((session) => session.id === activeSessionId
+      const currentSessionId = activeSessionIdRef.current;
+      if (currentSessionId) {
+        setSessions((current) => current.map((session) => session.id === currentSessionId
             ? { ...session, messages, updatedAt: Date.now() }
             : session));
         return;
@@ -60,12 +64,16 @@ export function ChatProvider({ children }) {
         messages,
         updatedAt: Date.now(),
       };
+      activeSessionIdRef.current = session.id;
       setActiveSessionId(session.id);
       setSessions((current) => [session, ...current]);
     },
     deleteSession: (id) => {
       setSessions((current) => current.filter((session) => session.id !== id));
-      setActiveSessionId((current) => current === id ? null : current);
+      if (activeSessionIdRef.current === id) {
+        activeSessionIdRef.current = null;
+        setActiveSessionId(null);
+      }
     },
   }), [sessions, activeSession, activeSessionId, theme, sidebarOpen]);
 
