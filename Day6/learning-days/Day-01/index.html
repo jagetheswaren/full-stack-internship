@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A simple resume webpage exercise." />
+    <title>Alex Morgan — Resume</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="resume">
+      <header class="intro">
+        <p class="eyebrow">JUNIOR DEVELOPER</p>
+        <h1>Alex Morgan</h1>
+        <p class="summary">Curious developer learning to build useful, accessible web experiences.</p>
+        <button id="availability-button" type="button">Check availability</button>
+        <p id="availability" class="availability" aria-live="polite"></p>
+      </header>
+      <section aria-labelledby="about-heading">
+        <h2 id="about-heading">About</h2>
+        <p>I enjoy solving problems, learning new tools, and working with people to turn ideas into practical projects.</p>
+      </section>
+      <section aria-labelledby="skills-heading">
+        <h2 id="skills-heading">Skills I am learning</h2>
+        <ul class="skills">
+          <li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li>
+        </ul>
+      </section>
+      <section aria-labelledby="experience-heading">
+        <h2 id="experience-heading">Projects</h2>
+        <article class="project">
+          <h3>Personal resume webpage</h3>
+          <p>Created a responsive page with semantic HTML, reusable CSS, and a small JavaScript interaction.</p>
+        </article>
+      </section>
+      <footer>Contact: alex@example.com · Replace this sample profile with your own details.</footer>
+    </main>
+  </body>
+</html>

@@ -1,4 +1,102 @@
-# Student Management System
+# Full-Stack Web Development — Daily Learning Log
+
+**Duration:** November 24 – December 4, 2026  
+**Focus:** Full-stack web development  
+**Learning approach:** Practical learning, hands-on exercises, and technical concepts
+
+This repository contains the existing Day 1–Day 8 exercise files, the completed Day 1–Day 3 Student Management System, and a record of the daily learning activities. Existing exercise folders are published as `Day1/` through `Day8/` without recreating their contents. Generated dependencies, build output, and secrets are excluded by the root `.gitignore`.
+
+## Daily development activities
+
+### Day 01 — November 24, 2026: HTML, CSS & JavaScript fundamentals
+
+- Studied HTML document structure, tags, and elements.
+- Practiced page layouts and developed a basic resume webpage.
+- Applied CSS for styling, colours, spacing, and alignment.
+- Explored basic JavaScript functionality.
+- Existing exercise files: [`Day1/`](Day1/).
+
+### Day 02 — November 25, 2026: React.js fundamentals
+
+- Learned React application structure, JSX, and functional components.
+- Practiced component creation and reusability.
+- Studied props, state, and communication between components.
+- Existing exercise files: [`Day2/`](Day2/).
+
+### Day 03 — November 26, 2026: React Context API & state management
+
+- Studied Context API, `useContext`, Provider, and Consumer concepts.
+- Practiced global state management and explored prop drilling.
+- Existing exercise files: [`Day3/`](Day3/).
+
+### Day 04 — November 27, 2026: React Router & navigation
+
+- Practiced client-side routes, `BrowserRouter`, `Routes`, `Route`, and `Link`.
+- Studied nested routing, `Outlet`, protected routes, and HTTP status codes.
+- Existing exercise files: [`Day4/`](Day4/).
+
+### Day 05 — November 28, 2026: Website hosting & deployment
+
+- Studied domain names, web hosting, deployment, and GitHub hosting.
+- Learned about monetization, maintenance, and continuous availability.
+- Existing exercise files: [`Day5/`](Day5/).
+
+### Day 06 — November 30, 2026: Node.js & Express.js backend development
+
+- Studied Node.js fundamentals and created an Express REST API.
+- Practiced GET, POST, PUT, and DELETE and `express.json()`.
+- Configured dotenv, CORS, and Helmet; reviewed API testing with Postman.
+- Existing exercise files: [`Day6/`](Day6/).
+
+### Day 07 — December 01, 2026: MongoDB & database integration
+
+- Studied databases, collections, documents, and MongoDB connection strings.
+- Practiced CRUD operations and frontend/backend API integration.
+- No source files were present in the existing local `Day7` folder.
+
+### Day 08 — December 02, 2026: Authentication & authorization
+
+- Studied bcrypt hashing, salt rounds, password comparison, and authorization.
+- Learned JWT header, payload, and signature, and compared cookies with localStorage.
+- Studied the security purpose of HttpOnly cookies.
+- Existing exercise files: [`Day8/`](Day8/).
+
+### Day 09 — December 03, 2026: JWT authentication & access control
+
+- Implemented registration, login, JWT verification, protected routes, and logout.
+- Practiced authentication middleware and role-based access control.
+- See the completed authentication feature in this Student Management System.
+
+### Day 10 — December 04, 2026: Backend architecture & file uploads
+
+- Planned a review of MVC architecture, models, routes, and middleware.
+- Studied Multer, Cloudinary concepts, frontend integration, and Postman testing.
+- **Status:** scheduled learning activity; December 4 is after the work completed on December 3.
+- This project implements validated local Multer uploads. Cloudinary is a learning topic and is not configured.
+
+## Learning outcomes
+
+- Built a React frontend and Express REST API.
+- Practiced REST operations, request validation, CORS, Helmet, and HTTP status codes.
+- Integrated MongoDB user accounts, bcrypt password hashing, and JWT authentication.
+- Implemented HttpOnly cookie sessions and role-based API access.
+- Added profile image uploads with Multer and API testing with Postman.
+- Practiced full-stack application organization, Git, and GitHub.
+
+## Technologies and tools
+
+| Category | Technologies |
+| --- | --- |
+| Frontend | HTML5, CSS3, JavaScript, React, Axios |
+| React concepts | JSX, props, state, Context API, React Router |
+| Backend | Node.js, Express |
+| Database | MongoDB, Mongoose |
+| Authentication | bcrypt, JWT, HttpOnly cookies |
+| File upload | Multer; Cloudinary concepts |
+| API testing | Postman, Node.js test runner |
+| Development and hosting | VS Code, Git, GitHub, web-hosting concepts |
+
+## Student Management System
 
 A full-stack learning project combining the three task days:
 
@@ -125,6 +223,25 @@ client/                   React + Axios frontend
 test/                     Node.js API tests
 ```
 
-## GitHub
+## Project layout
 
-Keep `.env`, MongoDB credentials, and production secrets private. Commit `.env.example`, not `.env`. To publish, create a GitHub repository and push this project directory as its own repository; the frontend and API can be deployed separately using the environment variables above.
+```text
+Day1/                     Existing Day 1 source files
+Day2/                     Existing Day 2 source files
+Day3/                     Existing Day 3 source files
+Day4/                     Existing Day 4 source files
+Day5/                     Existing Day 5 source files
+Day6/                     Existing Day 6 source files
+Day7/                     Existing folder (no source files)
+Day8/                     Existing Day 8 source files
+client/                   React + Axios application
+server.js                 API startup and MongoDB connection
+server/                   Express routes, models, and authentication middleware
+scripts/create-admin.js   Private initial-admin setup
+test/                     API behavior tests
+.gitignore                Shared generated-file and secret exclusions
+```
+
+## GitHub and deployment
+
+Repository: [jagetheswaren/student-management-system](https://github.com/jagetheswaren/student-management-system). This is a source repository, not a deployed production application. Configure MongoDB and environment variables before running; use HTTPS in production. Never publish `.env`, passwords, signing keys, or database credentials.
