@@ -168,12 +168,32 @@ export default function App() {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const [copiedIndex, setCopiedIndex] = useState(null);
+  const [serviceStatus, setServiceStatus] = useState("checking");
   const endRef = useRef(null);
 
   useEffect(() => {
     setMessages(activeSession?.messages || []);
     setError("");
   }, [activeSessionId, activeSession]);
+
+  useEffect(() => {
+    let active = true;
+    fetch(`${import.meta.env.VITE_API_URL || "/api"}/health`)
+      .then((response) => {
+        if (!response.ok) throw new Error("Health check failed");
+        return response.json();
+      })
+      .then((data) => {
+        if (active) setServiceStatus(data.geminiConfigured ? "ready" : "needs-key");
+      })
+      .catch(() => {
+        if (active) setServiceStatus("offline");
+      });
+
+    return () => {
+      active = false;
+    };
+  }, []);
 
   useEffect(() => {
     endRef.current?.scrollIntoView({ behavior: "smooth", block: "end" });
@@ -215,6 +235,12 @@ export default function App() {
   }
 
   const dark = theme === "dark";
+  const statusLabel = {
+    checking: "Connecting...",
+    ready: "Gemini ready",
+    "needs-key": "Gemini key needed",
+    offline: "API offline",
+  }[serviceStatus];
   return (
     <main className={`${dark ? "theme-dark" : "theme-light"} flex min-h-screen bg-canvas text-foreground transition-colors`}>
       <Sidebar />
@@ -227,7 +253,10 @@ export default function App() {
             </button>
           </div>
           <div className="flex items-center gap-1">
-            <span className="mr-2 hidden items-center gap-1.5 rounded-full border border-line px-2.5 py-1 text-[10px] text-muted sm:inline-flex"><span className="size-1.5 rounded-full bg-emerald-400" /> Gemini ready</span>
+            <span className="mr-2 hidden items-center gap-1.5 rounded-full border border-line px-2.5 py-1 text-[10px] text-muted sm:inline-flex">
+              <span className={`size-1.5 rounded-full ${serviceStatus === "ready" ? "bg-emerald-400" : serviceStatus === "offline" ? "bg-red-400" : "bg-amber-400"}`} />
+              {statusLabel}
+            </span>
             <Button variant="ghost" className="size-9" onClick={toggleTheme} aria-label={`Switch to ${dark ? "light" : "dark"} mode`}>
               {dark ? <Sun size={16} /> : <Moon size={16} />}
             </Button>

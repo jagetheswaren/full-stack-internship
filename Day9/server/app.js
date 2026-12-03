@@ -40,7 +40,7 @@ export function createApp({
   app.use(express.json({ limit: "16kb" }));
 
   app.get("/api/health", (_req, res) => {
-    res.json({ status: "ok" });
+    res.json({ status: "ok", geminiConfigured: Boolean(process.env.GEMINI_API_KEY) });
   });
 
   app.post(

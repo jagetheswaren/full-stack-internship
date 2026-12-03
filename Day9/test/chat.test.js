@@ -36,6 +36,15 @@ test("POST /api/ai/chat returns the generated reply", async () => {
   assert.deepEqual(receivedCalls.at(-1), { message: "Hello Gemini", history: [] });
 });
 
+test("GET /api/health reports API and Gemini configuration status", async () => {
+  const response = await fetch(`${baseUrl}/api/health`);
+  const body = await response.json();
+
+  assert.equal(response.status, 200);
+  assert.equal(body.status, "ok");
+  assert.equal(typeof body.geminiConfigured, "boolean");
+});
+
 test("POST /api/ai/chat rejects empty, oversized, and malformed conversation input", async () => {
   const emptyResponse = await fetch(`${baseUrl}/api/ai/chat`, {
     method: "POST",
