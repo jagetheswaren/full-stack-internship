@@ -31,3 +31,4 @@ services:
 # Persistent database storage
 volumes:
   mongo-data:
+
