@@ -2,7 +2,7 @@ services:
   - type: web
     name: pulseworks-ai-backend
     runtime: node
-    rootDir: backend
+    rootDir: pulseworks-ai/backend
     buildCommand: npm install
     startCommand: npm start
     healthCheckPath: /api/v1/health
