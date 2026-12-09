@@ -14,7 +14,10 @@ const startServer = async () => {
     process.exit(1);
   }
 
-  if (env.nodeEnv === 'production' && (!process.env.MONGO_URI || env.mongoUri.includes('127.0.0.1'))) {
+  if (
+    env.nodeEnv === 'production' &&
+    (!(process.env.MONGO_URI || process.env.MONGODB_URI) || env.mongoUri.includes('127.0.0.1'))
+  ) {
     logger.error('MONGO_URI is missing or points to localhost in production. Configure a MongoDB Atlas URI.');
     process.exit(1);
   }

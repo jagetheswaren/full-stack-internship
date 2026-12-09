@@ -261,4 +261,20 @@ test/                    API behavior tests
 
 ## GitHub
 
-Source repository: [jagetheswaren/full-stack-internship](https://github.com/jagetheswaren/full-stack-internship). The code is published on GitHub; GitHub source hosting does not run the application as a live website. Follow the deployment steps above to host the app. Keep `.env`, passwords, signing keys, and database credentials private.
+Source repository: [jagetheswaren/full-stack-internship](https://github.com/jagetheswaren/full-stack-internship). Keep `.env`, passwords, signing keys, and database credentials private.
+
+---
+
+## PulseWorks AI — Live Project & Public Launch
+
+The full-stack **PulseWorks AI** MERN collaboration platform is included in [`pulseworks-ai/`](pulseworks-ai/) and mirrored in [jagetheswaren/pulseworks-ai](https://github.com/jagetheswaren/pulseworks-ai).
+
+| Service | Public URL |
+|---|---|
+| **Live Web App (Vercel)** | https://pulseworks-ai-eight.vercel.app |
+| **Live Frontend (GitHub Pages — `pulseworks-ai`)** | https://jagetheswaren.github.io/pulseworks-ai/ |
+| **Live Frontend (GitHub Pages — `full-stack-internship`)** | https://jagetheswaren.github.io/full-stack-internship/ |
+| **Backend API & Socket.IO (Render)** | https://pulseworks-ai-backend-btjl.onrender.com |
+| **API Health Check** | https://pulseworks-ai-backend-btjl.onrender.com/api/v1/health |
+| **GHCR Backend Image** | `ghcr.io/jagetheswaren/pulseworks-ai-backend:latest` |
+| **GHCR Frontend Image** | `ghcr.io/jagetheswaren/pulseworks-ai-frontend:latest` |

@@ -281,21 +281,22 @@ Prebuilt container images are published to **GitHub Packages (GHCR)** via `.gith
 
 ## Contributing, Security & License
 
-- **Contributor:** [@jagetheswaren](https://github.com/jagetheswaren)
+- **Contributor:** [@jagetheswaren](https://github.com/jagetheswaren) (attributed on all commits authored with `Jagetheswaren <jagetheswaren@gmail.com>`; the initial 4 setup commits used local Git author `PulseWorks AI Developer <dev@pulseworks.ai>`, preserved truthfully in Git history)
 - **Contributing Guide:** See [CONTRIBUTING.md](CONTRIBUTING.md)
 - **Security Policy:** See [SECURITY.md](SECURITY.md)
 - **License:** [MIT License](LICENSE)
 
 ---
 
-## Deployment Status
+## Deployment Status & Live URLs
 
 | Service | Status | URL / Target |
 |---|---|---|
-| GitHub Repository | ✅ Pushed | https://github.com/jagetheswaren/pulseworks-ai (`main`) |
-| GitHub Pages (Frontend) | ✅ Deployed | https://jagetheswaren.github.io/pulseworks-ai/ |
-| GitHub Release | ✅ Published | https://github.com/jagetheswaren/pulseworks-ai/releases/tag/v1.0.0 |
-| GitHub Packages (GHCR) | ✅ Configured | `ghcr.io/jagetheswaren/pulseworks-ai-{backend,frontend}` |
-| MongoDB Atlas | ⏳ Pending account setup | Target DB: `pulseworks_ai` |
-| Render Backend | ⏳ Pending account deploy | Blueprint: `render.yaml` |
-| Vercel Frontend | ⏳ Pending account deploy | Root: `frontend/` (`frontend/vercel.json`) |
+| **GitHub Repository** | ✅ Live | https://github.com/jagetheswaren/pulseworks-ai (`main`) |
+| **Render Backend API** | ✅ Live & Verified (`200 OK`) | https://pulseworks-ai-backend-btjl.onrender.com |
+| **Backend Health Check** | ✅ Live & Verified (`200 OK`) | https://pulseworks-ai-backend-btjl.onrender.com/api/v1/health |
+| **MongoDB Atlas** | ✅ Connected & Verified | Project `pulseworks-AI` / Cluster `intellireview-cluster` / DB `pulseworks_ai` |
+| **Vercel Frontend** | ✅ Live & Verified (`200 OK`) | https://pulseworks-ai-eight.vercel.app |
+| **GitHub Pages (Public Frontend)** | ✅ Live & Verified (`200 OK`) | https://jagetheswaren.github.io/pulseworks-ai/ |
+| **GitHub Release** | ✅ Published | https://github.com/jagetheswaren/pulseworks-ai/releases/tag/v1.0.0 |
+| **GitHub Packages (GHCR)** | ✅ Published (`200 OK`) | `ghcr.io/jagetheswaren/pulseworks-ai-{backend,frontend}:latest` |
