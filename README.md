@@ -156,11 +156,13 @@ pulseworks-ai/               Full-stack collaboration platform
 
 ## Tools and technologies
 
-**Frontend:** HTML, CSS, JavaScript, React, Axios, React Router  
-**Backend:** Node.js, Express, REST APIs, Multer, Socket.IO  
-**Data and security:** MongoDB, Mongoose, bcrypt, JWT, HttpOnly cookies  
-**AI and search:** Gemini, embeddings, Pinecone  
-**Quality and delivery:** Postman, Jest, GitHub Actions, Docker, Git, GitHub
+| Area | Tools |
+| --- | --- |
+| Frontend | HTML, CSS, JavaScript, React, Axios, React Router |
+| Backend | Node.js, Express, REST APIs, Multer, Socket.IO |
+| Data and security | MongoDB, Mongoose, bcrypt, JWT, HttpOnly cookies |
+| AI and search | Gemini, embeddings, Pinecone |
+| Quality and delivery | Postman, Jest, GitHub Actions, Docker, Git, GitHub |
 
 ## Security notes
 
