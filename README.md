@@ -164,6 +164,19 @@ pulseworks-ai/               Full-stack collaboration platform
 | AI and search | Gemini, embeddings, Pinecone |
 | Quality and delivery | Postman, Jest, GitHub Actions, Docker, Git, GitHub |
 
+## GitHub project details
+
+These links provide the repository’s release history, deployment activity, package links, contributor graph, and language breakdown.
+
+| Section | Details |
+| --- | --- |
+| [About](https://github.com/jagetheswaren/full-stack-internship) | A full-stack learning portfolio with React, Node.js, MongoDB, PulseWorks AI, and Gemini + Pinecone RAG projects. The repository topics identify the main tools and areas. |
+| [Releases](https://github.com/jagetheswaren/full-stack-internship/releases) | No formal GitHub release has been published yet. Project code and changes are available from the `main` branch and the day-specific folders. |
+| [Deployments](https://github.com/jagetheswaren/full-stack-internship/deployments) | GitHub Pages deployment history is available here. The live PulseWorks AI frontend and API are listed in the [PulseWorks AI section](#pulseworks-ai). |
+| [Packages](https://github.com/users/jagetheswaren/packages?repo_name=full-stack-internship) | The PulseWorks AI backend and frontend container image names are listed in the [PulseWorks AI section](#pulseworks-ai). Package availability depends on GitHub Packages access. |
+| [Contributors](https://github.com/jagetheswaren/full-stack-internship/graphs/contributors) | GitHub’s contributor graph currently lists `jagetheswaren` as the repository contributor. The graph is calculated from commits on the default branch. |
+| [Languages](https://github.com/jagetheswaren/full-stack-internship) | GitHub detects languages from tracked source files. Current breakdown: JavaScript 92.6%, CSS 6.3%, HTML 1.0%, and Dockerfile 0.1%. This changes as the repository code changes. |
+
 ## Security notes
 
 - Keep `.env`, API keys, database credentials, passwords, and signing secrets private.
